@@ -30,15 +30,5 @@
   </head>
   <body>
     <div id="root"></div>
-    <script>
-      // Single page app: every route is served by index.html, so unknown
-      // paths fall back to the app instead of the 404 page.
-      window.addEventListener('DOMContentLoaded', function () {
-        if (location.pathname !== '/' && !location.pathname.match(/^\/(home|about|experience|services|skills|contact)\/?$/)) {
-          history.replaceState(null, '', '/');
-          window.location.reload();
-        }
-      });
-    </script>
   </body>
 </html>
